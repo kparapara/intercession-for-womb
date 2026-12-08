@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Intercession for the Womb | Kingdom Para Para</title>
+<meta name="description" content="Join Kingdom Para Para for a prayer call for pregnancy, conception, complications, and healing after loss.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300&family=Plus+Jakarta+Sans:wght@300;500;600&display=swap" rel="stylesheet">
+
+<style>
+  /* ===== Kingdom Para Para brand ===== */
+  .kpp-signup {
+    --gold: #BF8B19;
+    --stone: #EDECE9;
+    --terracotta: #A47562;
+    --aqua: #C1DAE1;
+    --navy: #0B234B;
+    --white: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 300;
+    color: var(--navy);
+    background: var(--stone);
+    padding: 56px 20px;
+    box-sizing: border-box;
+  }
+  .kpp-signup *, .kpp-signup *::before, .kpp-signup *::after { box-sizing: border-box; }
+
+  .kpp-card {
+    max-width: 620px;
+    margin: 0 auto;
+    background: var(--white);
+    border-top: 6px solid var(--gold);
+    border-radius: 4px;
+    box-shadow: 0 18px 50px rgba(11, 35, 75, 0.10);
+    overflow: hidden;
+  }
+  .kpp-head {
+    background: var(--navy);
+    color: var(--stone);
+    text-align: center;
+    padding: 44px 32px 38px;
+  }
+  .kpp-eyebrow {
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin: 0 0 14px;
+  }
+  .kpp-title {
+    font-family: 'Oranienbaum', serif;
+    font-weight: 400;
+    font-size: clamp(34px, 7vw, 50px);
+    line-height: 1.05;
+    margin: 0 0 14px;
+    color: var(--white);
+  }
+  .kpp-sub {
+    font-family: 'Newsreader', serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: clamp(18px, 3.6vw, 22px);
+    line-height: 1.4;
+    margin: 0 auto;
+    max-width: 460px;
+    color: var(--aqua);
+  }
+  .kpp-date {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 8px 18px;
+    border: 1px solid var(--gold);
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: var(--stone);
+  }
+
+  .kpp-body { padding: 36px 36px 40px; }
+  .kpp-intro { font-size: 16px; line-height: 1.7; margin: 0 0 18px; }
+  .kpp-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 26px;
+    display: grid;
+    gap: 8px;
+  }
+  .kpp-list li {
+    position: relative;
+    padding-left: 24px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .kpp-list li::before {
+    content: "";
+    position: absolute;
+    left: 4px; top: 8px;
+    width: 8px; height: 8px;
+    background: var(--gold);
+    transform: rotate(45deg);
+  }
+
+  .kpp-verse {
+    background: var(--stone);
+    border-left: 3px solid var(--terracotta);
+    padding: 18px 22px;
+    margin: 0 0 30px;
+    font-family: 'Newsreader', serif;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 1.55;
+  }
+  .kpp-verse cite {
+    display: block;
+    margin-top: 8px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-style: normal;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    color: var(--terracotta);
+  }
+
+  .kpp-form { display: grid; gap: 18px; }
+  .kpp-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 7px;
+  }
+  .kpp-field .kpp-optional {
+    font-weight: 300;
+    text-transform: none;
+    letter-spacing: 0;
+    color: var(--terracotta);
+  }
+  .kpp-field input,
+  .kpp-field select {
+    width: 100%;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--navy);
+    padding: 14px 16px;
+    border: 1px solid #CFCBC4;
+    border-radius: 4px;
+    background: var(--white);
+    appearance: none;
+    -webkit-appearance: none;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  .kpp-field select {
+    background-image: linear-gradient(45deg, transparent 50%, var(--gold) 50%), linear-gradient(135deg, var(--gold) 50%, transparent 50%);
+    background-position: calc(100% - 22px) 50%, calc(100% - 16px) 50%;
+    background-size: 6px 6px;
+    background-repeat: no-repeat;
+    padding-right: 44px;
+  }
+  .kpp-field input:focus,
+  .kpp-field select:focus {
+    outline: none;
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(191, 139, 25, 0.18);
+  }
+
+  .kpp-hidden { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+  .kpp-btn {
+    margin-top: 6px;
+    width: 100%;
+    padding: 17px 20px;
+    border: none;
+    border-radius: 4px;
+    background: var(--gold);
+    color: var(--white);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background .2s, transform .1s;
+  }
+  .kpp-btn:hover { background: #A57612; }
+  .kpp-btn:active { transform: scale(0.99); }
+  .kpp-btn[disabled] { opacity: .65; cursor: wait; }
+
+  .kpp-note {
+    font-size: 12.5px;
+    line-height: 1.6;
+    color: #5B6478;
+    text-align: center;
+    margin: 4px 0 0;
+  }
+  .kpp-error {
+    display: none;
+    background: #F6E9E4;
+    border-left: 3px solid var(--terracotta);
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+
+  .kpp-success {
+    display: none;
+    text-align: center;
+    padding: 12px 4px 4px;
+  }
+  .kpp-success h3 {
+    font-family: 'Oranienbaum', serif;
+    font-weight: 400;
+    font-size: 34px;
+    margin: 0 0 10px;
+  }
+  .kpp-success p { font-size: 16px; line-height: 1.7; margin: 0 0 10px; }
+  .kpp-success .kpp-signoff {
+    font-family: 'Newsreader', serif;
+    font-style: italic;
+    font-size: 19px;
+    color: var(--terracotta);
+    margin-top: 18px;
+  }
+
+  .kpp-foot {
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-top: 26px;
+  }
+
+  @media (max-width: 520px) {
+    .kpp-signup { padding: 28px 12px; }
+    .kpp-head { padding: 36px 22px 30px; }
+    .kpp-body { padding: 28px 22px 32px; }
+  }
+</style>
+<link rel="stylesheet" href="https://sibforms.com/forms/end-form/build/sib-styles.css">
+<style>
+  /* ===== Brevo form, restyled to Kingdom Para Para brand ===== */
+  :where(.sib-form-message-panel) { display: none; }
+  .kpp-signup .sib-form { padding: 0 !important; background: transparent !important; text-align: left !important; }
+  .kpp-signup .sib-form-container { max-width: 100%; }
+  .kpp-signup #sib-container {
+    max-width: 100% !important; padding: 0 !important; border: none !important;
+    background: transparent !important; text-align: left !important;
+  }
+  .kpp-signup .sib-form-block { padding: 0 !important; }
+  .kpp-signup .sib-form .form__entry { margin-bottom: 18px; }
+  .kpp-signup .sib-form .entry__label {
+    font-family: 'Plus Jakarta Sans', sans-serif !important; font-size: 13px !important; font-weight: 600 !important;
+    letter-spacing: .06em; text-transform: uppercase; color: #0B234B !important; margin-bottom: 7px;
+  }
+  .kpp-signup .sib-form .entry__label::after { color: #A47562 !important; }
+  .kpp-signup .sib-form .entry__field { border: none !important; background: transparent !important; box-shadow: none !important; }
+  .kpp-signup .sib-form .input {
+    width: 100%; font-family: 'Plus Jakarta Sans', sans-serif !important; font-size: 16px !important; font-weight: 300;
+    color: #0B234B; padding: 14px 16px !important; border: 1px solid #CFCBC4 !important; border-radius: 4px;
+    background: #FFFFFF; box-sizing: border-box; transition: border-color .2s, box-shadow .2s;
+  }
+  .kpp-signup .sib-form .input:focus { outline: none; border-color: #BF8B19 !important; box-shadow: 0 0 0 3px rgba(191,139,25,.18); }
+  .kpp-signup #sib-container input::placeholder { font-family: 'Plus Jakarta Sans', sans-serif; color: #9AA1AE; }
+  .kpp-signup .sib-form .entry__error {
+    font-family: 'Plus Jakarta Sans', sans-serif !important; font-size: 14px !important;
+    color: #0B234B !important; background: #F6E9E4 !important; border-color: #A47562 !important;
+  }
+  .kpp-signup .sib-form-block__button {
+    width: 100%; justify-content: center; margin-top: 6px; padding: 17px 20px !important;
+    border: none !important; border-radius: 4px !important; background: #BF8B19 !important; color: #FFFFFF !important;
+    font-family: 'Plus Jakarta Sans', sans-serif !important; font-size: 15px !important; font-weight: 600 !important;
+    letter-spacing: .14em; text-transform: uppercase; cursor: pointer;
+  }
+  .kpp-signup .sib-form-block__button:hover { background: #A57612 !important; }
+  .kpp-signup .input--hidden { display: none !important; }
+  .kpp-signup .sib-form-block__button .icon { width: 16px; height: 16px; margin-right: 8px; fill: #FFFFFF; vertical-align: middle; }
+  .kpp-signup .sib-hide-loader-icon { display: none !important; }
+  .kpp-signup .sib-form-message-panel {
+    max-width: 100% !important; margin: 0 0 20px; padding: 18px 20px; border-radius: 4px;
+    font-family: 'Plus Jakarta Sans', sans-serif !important; font-size: 15px !important; line-height: 1.6; text-align: left;
+  }
+  .kpp-signup #success-message { background: #EDECE9 !important; color: #0B234B !important; border: 1px solid #BF8B19 !important; }
+  .kpp-signup #error-message { background: #F6E9E4 !important; color: #0B234B !important; border: 1px solid #A47562 !important; }
+  .kpp-signup .sib-notification__icon { fill: #BF8B19; }
+</style>
+</head>
+<body style="margin:0;background:#EDECE9;">
+
+<!-- ================================================================
+     KINGDOM PARA PARA · PREGNANCY INTERCESSION SIGN-UP
+     To put this on an existing page instead of using it as its own
+     page: copy the <link> font tags + <style> block from the <head>,
+     and everything from <section class="kpp-signup"> to the end
+     of the Brevo scripts.
+
+     The Brevo form is already connected. Upload this file as-is.
+     ================================================================ -->
+
+<section class="kpp-signup">
+  <div class="kpp-card">
+
+    <div class="kpp-head">
+      <p class="kpp-eyebrow">Kingdom Para Para · Intercession Call</p>
+      <!-- EDIT: title -->
+      <h1 class="kpp-title">Intercession for the Womb</h1>
+      <p class="kpp-sub">A night of prayer, agreement, and expectation for every mother, every womb, and every promise.</p>
+      <!-- EDIT: date & time -->
+      <span class="kpp-date">Saturday, December 26 · 8 PM EST · Live on Google Meet</span>
+    </div>
+
+    <div class="kpp-body">
+      <p class="kpp-intro">We are gathering to stand in faith together. Whatever your story, you are welcome. We're praying for:</p>
+      <ul class="kpp-list">
+        <li>Mothers who are pregnant right now</li>
+        <li>Those believing God to conceive</li>
+        <li>Pregnancies facing complications</li>
+        <li>Healing for those who have experienced miscarriage or loss</li>
+        <li>Every concern touching pregnancy, birth, and the womb</li>
+      </ul>
+
+      <blockquote class="kpp-verse">
+        But He was wounded for our transgressions,<br>
+        He was bruised for our iniquities;<br>
+        The chastisement for our peace was upon Him,<br>
+        And by His stripes we are healed.
+        <cite>Isaiah 53:5 NKJV</cite>
+      </blockquote>
+
+      <!-- Begin Brevo Form (connected to your Brevo list) -->
+      <div class="sib-form">
+        <div id="sib-form-container" class="sib-form-container">
+
+          <div id="error-message" class="sib-form-message-panel">
+            <div class="sib-form-message-panel__text sib-form-message-panel__text--center">
+              <span class="sib-form-message-panel__inner-text">Your sign-up could not be saved. Please try again.</span>
+            </div>
+          </div>
+
+          <div id="success-message" class="sib-form-message-panel">
+            <div class="sib-form-message-panel__text sib-form-message-panel__text--center">
+              <span class="sib-form-message-panel__inner-text">
+                <strong>Almost there!</strong> Check your inbox now and click the confirmation button to save your seat. Your Google Meet link and reminders will only come once you confirm. Don't see it? Peek in spam or promotions. From glory to glory 🤍
+              </span>
+            </div>
+          </div>
+
+          <div id="sib-container" class="sib-container--large sib-container--vertical">
+            <form id="sib-form" method="POST" action="https://45c75b6f.sibforms.com/serve/MUIFAHgGHgd99seHa_GUD_WuPRueii_Swfrf9xGVVi0JJrCAOP0czq1-z6F9WvFgjz_JirIp32O66O-YW7ITeIJI78X4ChVWjMIiZ3HFx2t7FasAbc4RWxOUHErlYaFQCsx8cQHFhwbXAh6J-yf2KHgGgby4WVGYIoUUwaJ9KB5c-vQLjSc1NtibnEQxJ-uv2c9gvC-lndOjAWd76w==" data-type="subscription">
+
+              <div class="sib-input sib-form-block">
+                <div class="form__entry entry_block">
+                  <div class="form__label-row">
+                    <label class="entry__label" for="FIRSTNAME" data-required="*">First name</label>
+                    <div class="entry__field">
+                      <input class="input" maxlength="200" type="text" id="FIRSTNAME" name="FIRSTNAME" autocomplete="given-name" placeholder="Your first name" data-required="true" required />
+                    </div>
+                  </div>
+                  <label class="entry__error entry__error--primary"></label>
+                </div>
+              </div>
+
+              <div class="sib-input sib-form-block">
+                <div class="form__entry entry_block">
+                  <div class="form__label-row">
+                    <label class="entry__label" for="LASTNAME" data-required="*">Last name</label>
+                    <div class="entry__field">
+                      <input class="input" maxlength="200" type="text" id="LASTNAME" name="LASTNAME" autocomplete="family-name" placeholder="Your last name" data-required="true" required />
+                    </div>
+                  </div>
+                  <label class="entry__error entry__error--primary"></label>
+                </div>
+              </div>
+
+              <div class="sib-input sib-form-block">
+                <div class="form__entry entry_block">
+                  <div class="form__label-row">
+                    <label class="entry__label" for="EMAIL" data-required="*">Email</label>
+                    <div class="entry__field">
+                      <input class="input" type="text" id="EMAIL" name="EMAIL" autocomplete="email" value="" placeholder="you@example.com" data-required="true" required />
+                    </div>
+                  </div>
+                  <label class="entry__error entry__error--primary"></label>
+                </div>
+              </div>
+
+              <div class="sib-form-block">
+                <button class="sib-form-block__button sib-form-block__button-with-loader" form="sib-form" type="submit">
+                  <svg class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon" viewBox="0 0 512 512">
+                    <path d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z" />
+                  </svg>
+                  Save My Seat
+                </button>
+              </div>
+
+              <input type="text" name="email_address_check" value="" class="input--hidden">
+              <input type="hidden" name="locale" value="en">
+            </form>
+          </div>
+        </div>
+      </div>
+      <!-- End Brevo Form -->
+
+      <p class="kpp-note">You'll get the call link, reminders, and a few emails to prepare your heart before we pray. Unsubscribe anytime.</p>
+
+      <p class="kpp-foot">Kingdom Para Para</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code';
+  window.LOCALE = 'en';
+  window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "Please enter a valid email address.";
+  window.REQUIRED_ERROR_MESSAGE = "This field cannot be left blank.";
+  window.GENERIC_INVALID_MESSAGE = "The information provided is invalid. Please review and try again.";
+  window.INVALID_NUMBER = "The information provided is invalid. Please review and try again.";
+  window.INVALID_DATE = "Please enter a valid date";
+  window.REQUIRED_MULTISELECT_MESSAGE = 'Please select at least 1 option';
+  window.translation = { common: { selectedList: '{quantity} list selected', selectedLists: '{quantity} lists selected', selectedOption: '{quantity} selected', selectedOptions: '{quantity} selected' } };
+  var AUTOHIDE = Boolean(0);
+</script>
+<script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
+
+</body>
+</html>
